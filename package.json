@@ -1,0 +1,6 @@
+{
+  "name": "drift-browser-tests",
+  "private": true,
+  "scripts": {"test": "node tests/browser.mjs"},
+  "devDependencies": {"playwright-core": "1.56.1"}
+}

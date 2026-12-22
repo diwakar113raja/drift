@@ -1,0 +1,14 @@
+target/
+*.log
+*.mv.db
+*.trace.db
+.env
+.browser/
+.idea/
+*.zip
+node_modules/
+site/
+.env.*
+*.p12
+*.key
+*.pem
